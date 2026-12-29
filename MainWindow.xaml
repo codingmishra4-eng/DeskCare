@@ -19,6 +19,20 @@
                 </views:NetworkView.DataContext>
             </views:NetworkView>
         </TabItem>
+        <TabItem Header="Email Domain">
+            <views:EmailView>
+                <views:EmailView.DataContext>
+                    <vm:EmailViewModel />
+                </views:EmailView.DataContext>
+            </views:EmailView>
+        </TabItem>
+        <TabItem Header="Event Log and Report">
+            <views:EventsView>
+                <views:EventsView.DataContext>
+                    <vm:EventsViewModel />
+                </views:EventsView.DataContext>
+            </views:EventsView>
+        </TabItem>
         <TabItem Header="Issue Log">
             <views:IssuesView>
                 <views:IssuesView.DataContext>

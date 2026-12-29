@@ -1,0 +1,21 @@
+<UserControl x:Class="DeskCare.Views.EventsView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <DockPanel Margin="10">
+        <WrapPanel DockPanel.Dock="Top" Margin="0,0,0,8">
+            <ComboBox ItemsSource="{Binding LogNames}" SelectedItem="{Binding LogName}"
+                      Width="140" Margin="0,0,8,0" />
+            <Button Content="Load errors" Command="{Binding LoadCommand}" />
+            <Button Content="Export report" Command="{Binding ExportCommand}" />
+        </WrapPanel>
+        <DataGrid ItemsSource="{Binding Events}" IsReadOnly="True" AutoGenerateColumns="False">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Time" Binding="{Binding Time, StringFormat=dd-MM-yyyy HH:mm}" />
+                <DataGridTextColumn Header="Level" Binding="{Binding Level}" />
+                <DataGridTextColumn Header="Source" Binding="{Binding Source}" Width="180" />
+                <DataGridTextColumn Header="Event ID" Binding="{Binding EventId}" />
+                <DataGridTextColumn Header="Message" Binding="{Binding Message}" Width="*" />
+            </DataGrid.Columns>
+        </DataGrid>
+    </DockPanel>
+</UserControl>

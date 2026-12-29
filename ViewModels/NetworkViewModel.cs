@@ -24,7 +24,7 @@ public class NetworkViewModel : ObservableObject
     }
 
     private Task<string> TestPortAsync(string host) =>
-        int.TryParse(Port, out var port) && port is > 0 and <= 65535
+        InputRules.TryParsePort(Port, out var port)
             ? NetworkService.TestPortAsync(host, port)
             : Task.FromResult("Enter a port from 1 to 65535");
 
