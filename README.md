@@ -2,6 +2,7 @@
 
 A Windows troubleshooting assistant built with C#, .NET 10, WPF and SQLite.
 [Download DeskCare for Windows](https://github.com/codingmishra4-eng/DeskCare/releases/latest)
+
 Note: DeskCare is not code-signed, so Windows SmartScreen may warn you. If you trust this source, click More info, then Run anyway.
 
 ## Features
