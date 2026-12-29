@@ -10,6 +10,23 @@ A Windows troubleshooting assistant built with C#, .NET 10, WPF and SQLite.
 - Text report export
 - Issue log: add, search, update status and record the fix
 
+## Screenshots
+
+### Dashboard
+![Dashboard](docs/dashboard.png)
+
+### Network checks
+![Network checks](docs/network.png)
+
+### Email domain checks
+![Email domain checks](docs/email.png)
+
+### Event log and report
+![Event log and report](docs/events.png)
+
+### Issue log
+![Issue log](docs/issues.png)
+
 ## Run
 Requires Windows and the .NET 10 SDK.
 
