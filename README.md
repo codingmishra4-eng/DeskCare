@@ -1,6 +1,7 @@
 # DeskCare
 
 A Windows troubleshooting assistant built with C#, .NET 10, WPF and SQLite.
+[Download DeskCare for Windows](https://github.com/codingmishra4-eng/DeskCare/releases/latest)
 
 ## Features
 - Dashboard: OS, RAM, disk space and top processes by memory
